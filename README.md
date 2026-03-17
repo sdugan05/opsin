@@ -1,6 +1,6 @@
-# Opsin Photoreception Lab
+# Opsin Photoreception Simulation
 
-An interactive C + raylib simulation of animal opsin photoreception. The app visualizes:
+An interactive simulation of animal opsin photoreception, written in C with raylib for graphics. The app visualizes:
 
 ![Opsin photoreception simulation](screenshot.png)
 
@@ -8,7 +8,7 @@ An interactive C + raylib simulation of animal opsin photoreception. The app vis
 - 11-cis retinal bound in the receptor pocket through a Schiff-base linkage
 - photon-triggered retinal isomerization toward an all-trans state
 - downstream G-protein signaling, cGMP reduction, channel closure, and hyperpolarization
-- a 3D retinal view grounded in the PubChem retinal conformer for CID 638015
+- a 3D retinal view based on the PubChem retinal conformer for CID 638015
 
 ## Run
 
