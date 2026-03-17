@@ -1016,7 +1016,7 @@ static void draw_scene(Rectangle scene, const Simulation *sim) {
     float overlap = absorption_overlap(sim->wavelength_nm);
     Color spectral = wavelength_to_color(sim->wavelength_nm);
     DrawText(TextFormat("Spectral overlap: %.0f nm | %d%%", sim->wavelength_nm, (int)(overlap * 100.0f)),
-             (int)(scene.x + scene.width - 280.0f),
+             (int)(scene.x + scene.width - 480.0f),
              (int)(scene.y + 24.0f),
              20,
              spectral);

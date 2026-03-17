@@ -2,6 +2,8 @@
 
 An interactive C + raylib simulation of animal opsin photoreception. The app visualizes:
 
+![Opsin photoreception simulation](screenshot.png)
+
 - opsin as a seven-transmembrane GPCR embedded in a membrane
 - 11-cis retinal bound in the receptor pocket through a Schiff-base linkage
 - photon-triggered retinal isomerization toward an all-trans state
